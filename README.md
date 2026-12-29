@@ -5,6 +5,11 @@ Full Stack Development – MT2 Practical Examination project built with **React.
 **Submitted by:** Akashh yadav  
 **Roll Number:** 2500320100127
 
+## Live Deployment
+
+- **Frontend (Render Static Site):** https://fsd3-mt2-frontend-2qjq.onrender.com
+- **Backend API (Render Web Service):** https://fsd3-mt2-8hyc.onrender.com
+
 ## Features
 
 - **Dashboard**: Displays total item reports, lost items, found items, open reports, returned items, and recent reports.
